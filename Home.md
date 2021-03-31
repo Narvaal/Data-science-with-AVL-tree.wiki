@@ -3,7 +3,7 @@
 ## Integrantes
 
 ### Alessandro
--Front-end
+- Front-end
 
 ### Nathan
 - Leitura de dados, sintetização das classes
